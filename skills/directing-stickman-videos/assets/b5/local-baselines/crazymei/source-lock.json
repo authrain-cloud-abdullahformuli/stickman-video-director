@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "source": "installed CrazyMei assets/templates/{16x9,9x16}/src",
+  "purpose": "read-only choreography and native geometry study; not runtime",
+  "files": [
+    {
+      "path": "choreography-source/16x9/hook.html",
+      "sha256": "66f9d837fd8de5f17853c36ce131d1c9d5a7e6a119360a01b254551657bbc864"
+    },
+    {
+      "path": "choreography-source/16x9/mistake-1.html",
+      "sha256": "088a4d33e4072dbb3abc5120e95b4b6932aa298698525bd8dee5d7c323521a79"
+    },
+    {
+      "path": "choreography-source/16x9/mistake-2.html",
+      "sha256": "2d65124cc4eac2c04b8bd9abf15f6b10a26889197f38313a9b21413881a3bc82"
+    },
+    {
+      "path": "choreography-source/16x9/mistake-3.html",
+      "sha256": "98c84560d3947ee96a4fe9b069b493dde46b7c64b9de19ad75635400d9d69188"
+    },
+    {
+      "path": "choreography-source/9x16/hook.html",
+      "sha256": "35a11b80a64383a9ca3e1513bfda4e9677cac59b9a613f665deaea5c315fe778"
+    },
+    {
+      "path": "choreography-source/9x16/mistake-1.html",
+      "sha256": "aeb4d5ba343a314d53ff75acf04d7281b0cc824b5322c216a7f94264dd9f1741"
+    },
+    {
+      "path": "choreography-source/9x16/mistake-2.html",
+      "sha256": "e980f31f0830c47f681208f136ee589d4dd35fa6a9573fb6765b04a4a8f6ae95"
+    },
+    {
+      "path": "choreography-source/9x16/mistake-3.html",
+      "sha256": "f41f0e97298cbdaf8f76333f8bc88606b58758601de2c178e17fbf3ba8090cd8"
+    }
+  ]
+}
