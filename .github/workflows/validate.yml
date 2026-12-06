@@ -1,0 +1,29 @@
+name: Validation CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: node test.mjs
+      - run: bash tests/verify-readmes.sh
+      - run: python3 tests/verify-a6-guidance.py
+      - run: python3 tests/verify-ab-preservation.py
+      - run: python3 tests/verify-historical-cartoon.py
+      - run: python3 tests/verify-cozy-storytelling.py
+      - run: python3 tests/verify-voice-continuity.py
+      - run: python3 tests/verify-b1-baseline.py
+      - run: python3 tests/verify-b1-production-standard.py
+      - run: bash tests/verify-classic-character.sh

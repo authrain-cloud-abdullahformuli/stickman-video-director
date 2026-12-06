@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "stickman-video-director"
+message: "If you reference this repository, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Formuli
+    given-names: Abdullah
+    email: authrainmedia@gmail.com
+repository-code: "https://github.com/authrain-cloud-abdullahformuli/stickman-video-director"
+url: "https://github.com/authrain-cloud-abdullahformuli/stickman-video-director"
+license: MIT
+date-released: "2026-12-05"
